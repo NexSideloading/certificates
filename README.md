@@ -59,8 +59,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Vietnam Electricity | ❌ Revoked | Dec 14 12:19:31 2025 GMT | Dec 14 12:19:31 2026 GMT |
 | Beihang University (buaawxworklocalNOTI) | ❌ Revoked | Jan 7 09:01:23 2026 GMT | Dec 3 02:06:44 2026 GMT |
 | Beihang University (bhpanshare) | ❌ Revoked | Jan 7 08:00:13 2026 GMT | Dec 3 02:06:44 2026 GMT |
-| VINWASH COMPANY LIMITED | ❌ Revoked | Dec 2 11:55:15 2025 GMT | Dec 2 11:55:15 2026 GMT |
-| NAVECO Ltd (8OO2dj) | ❌ Revoked | Dec 2 07:34:16 2025 GMT | Dec 2 07:34:16 2026 GMT |
 
 ---
 
