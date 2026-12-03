@@ -37,10 +37,10 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
-| Ecolab Inc (epiddev) | ✅ Signed | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
-| Ecolab Inc (epidqa) | ✅ Signed | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
-| Ecolab Inc (epid2026) | ✅ Signed | Jun 29 03:14:07 2026 GMT | Jun 29 03:14:07 2027 GMT |
 | Chengdu Railway Bureau | ❌ Revoked | Oct 2 12:12:27 2026 GMT | Oct 2 12:12:27 2027 GMT |
+| Ecolab Inc (epiddev) | ❌ Revoked | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
+| Ecolab Inc (epidqa) | ❌ Revoked | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
+| Ecolab Inc (epid2026) | ❌ Revoked | Jun 29 03:14:07 2026 GMT | Jun 29 03:14:07 2027 GMT |
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (workone) | ❌ Revoked | Jun 23 08:49:44 2026 GMT | Jun 23 08:49:44 2027 GMT |
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (worktwo) | ❌ Revoked | Jun 23 08:49:28 2026 GMT | Jun 23 08:49:28 2027 GMT |
 | Moving Increasingly Interconnected Technology Co., Ltd (comoaddw) | ❌ Revoked | Jun 13 11:29:31 2026 GMT | Jun 13 11:29:31 2027 GMT |
@@ -57,8 +57,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Viet Nam Rubber Group Limited (XC iOS demo4) | ❌ Revoked | Jan 25 03:07:51 2026 GMT | Jan 25 03:07:51 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo3) | ❌ Revoked | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
 | Vietnam Electricity | ❌ Revoked | Dec 14 12:19:31 2025 GMT | Dec 14 12:19:31 2026 GMT |
-| Beihang University (buaawxworklocalNOTI) | ❌ Revoked | Jan 7 09:01:23 2026 GMT | Dec 3 02:06:44 2026 GMT |
-| Beihang University (bhpanshare) | ❌ Revoked | Jan 7 08:00:13 2026 GMT | Dec 3 02:06:44 2026 GMT |
 
 ---
 
@@ -71,13 +69,13 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
 | Naravision Co., Ltd | ✅ Signed | Apr 17 04:32:38 2026 GMT | Apr 17 04:32:38 2027 GMT |
-| China Duty Free Group Co., Ltd | ✅ Signed | Apr 15 08:04:51 2026 GMT | Apr 15 08:04:51 2027 GMT |
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
+| China Duty Free Group Co., Ltd | ❌ Revoked | Apr 15 08:04:51 2026 GMT | Apr 15 08:04:51 2027 GMT |
 
 ---
 
