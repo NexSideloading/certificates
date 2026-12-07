@@ -98,6 +98,11 @@ def get_certificate_status(cert_name, no_p12=False):
         cert_dir = Path(cert_name)
         if not cert_dir.is_dir() and (Path("local") / cert_name).is_dir():
             cert_dir = Path("local") / cert_name
+            print(f"  📂 Using local certificate folder: {cert_dir}")
+        elif cert_dir.is_dir():
+            print(f"  📂 Using certificate folder: {cert_dir}")
+        else:
+            print(f"  ⚠️ Certificate folder not found: {cert_name} (also checked local/{cert_name})")
         # Find the .p12 and .mobileprovision files
         p12_files = list(cert_dir.glob("*.p12"))
         mp_files = list(cert_dir.glob("*.mobileprovision"))
