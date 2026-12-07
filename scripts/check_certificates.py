@@ -249,60 +249,6 @@ def parse_readme_table(readme_content):
 
     return certificates, lines
 
-def discover_local_certificates(existing_certificates):
-    """Find complete locally downloaded certificates not already listed in README."""
-    local_dir = Path("local")
-    if not local_dir.is_dir():
-        return []
-
-    existing_names = {cert["company"].strip() for cert in existing_certificates}
-    discovered = []
-
-    # Use local/list as the authoritative list of locally hosted certificates.
-    list_file = local_dir / "list"
-    if not list_file.is_file():
-        print("⚠️ local/list not found; skipping local certificate discovery")
-        return discovered
-
-    try:
-        names = list_file.read_text(encoding="utf-8").splitlines()
-    except OSError as exc:
-        print(f"⚠️ Could not read local/list: {exc}")
-        return discovered
-
-    for raw_name in names:
-        name = raw_name.strip()
-        if not name or name in existing_names:
-            continue
-
-        # Names come from local/list, but still reject paths to prevent traversal.
-        if name in (".", "..") or "/" in name or "\\" in name:
-            print(f"⚠️ Skipping invalid local certificate name: {name}")
-            continue
-
-        cert_dir = local_dir / name
-        if not cert_dir.is_dir():
-            print(f"⚠️ Local certificate folder missing: {cert_dir}")
-            continue
-
-        if not list(cert_dir.glob("*.p12")) or not list(cert_dir.glob("*.mobileprovision")):
-            print(f"⚠️ Incomplete local certificate; not adding to README: {name}")
-            continue
-
-        discovered.append({
-            "company": name,
-            "status": "Unknown",
-            "valid_from": "",
-            "valid_to": "",
-            "line_index": None,
-            "no_p12": False
-        })
-        existing_names.add(name)
-        print(f"➕ Discovered local certificate: {name}")
-
-    return discovered
-
-
 def sort_certificates_by_expiry(certificates):
     def get_sort_key(cert):
         status = cert.get('status', '').lower()
@@ -490,16 +436,13 @@ def main():
 
     certificates, lines = parse_readme_table(readme_content)
 
-    # Local certificates are intentionally kept out of Git by .gitignore.
-    # Their names and status metadata still belong in the public README.
-    local_certificates = discover_local_certificates(certificates)
-    certificates.extend(local_certificates)
-
+    # Only certificates already listed in README.md are processed.
+    # Their files may be in the normal certificate folder or in local/.
     if not certificates:
-        print("No certificates found in README.md or local/")
+        print("No certificates found in README.md")
         return
 
-    print(f"Found {len(certificates)} certificates ({len(local_certificates)} local)")
+    print(f"Found {len(certificates)} certificates in README.md")
 
     updated_certs = []
     deleted_certs = []
