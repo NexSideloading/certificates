@@ -271,12 +271,12 @@ def discover_local_certificates(existing_certificates):
         return discovered
 
     for raw_name in names:
-        name = raw_name.strip().rstrip("\\r")
+        name = raw_name.strip()
         if not name or name in existing_names:
             continue
 
         # Names come from local/list, but still reject paths to prevent traversal.
-        if name in (".", "..") or "/" in name or "\\\\" in name:
+        if name in (".", "..") or "/" in name or "\\" in name:
             print(f"⚠️ Skipping invalid local certificate name: {name}")
             continue
 
