@@ -39,76 +39,7 @@ jobs:
         curl --fail --silent --show-error --location "$base_url/list" --output local/list
 
         while IFS= read -r name || [[ -n "$name" ]]; do
-          name="${name%      run: |
-        set -euo pipefail
-
-        find . -type f -name "password.txt" -print0 | while IFS= read -r -d '' passfile; do
-          dir="$(dirname "$passfile")"
-          current_pass="$(tr -d '\r\n' < "$passfile")"
-
-          if [ "$current_pass" = "NexCerts" ]; then
-            echo "✔ Already NexCerts: $dir"
-            continue
-          fi
-
-          mapfile -t p12s < <(find "$dir" -maxdepth 1 -name "*.p12")
-
-          if [ "${#p12s[@]}" -eq 0 ]; then
-            echo "⚠ No .p12 found in $dir"
-            continue
-          fi
-
-          for p12_file in "${p12s[@]}"; do
-            echo "🔁 Updating password for $p12_file"
-
-            pem_file="$dir/temp.pem"
-            new_p12="$dir/temp.p12"
-
-            openssl pkcs12 \
-              -legacy \
-              -in "$p12_file" \
-              -out "$pem_file" \
-              -nodes \
-              -passin pass:"$current_pass"
-
-            openssl pkcs12 \
-              -export \
-              -in "$pem_file" \
-              -out "$new_p12" \
-              -passout "pass:NexCerts"
-
-            mv "$new_p12" "$p12_file"
-            rm -f "$pem_file"
-          done
-
-          echo "NexCerts" > "$passfile"
-          echo "✅ Updated passwords in $dir"
-        done
-
-    - name: Check certificate statuses
-      run: |
-        python scripts/check_certificates.py
-        
-    - name: Commit & Push changes safely
-      run: |
-        git config --global user.name "GitHub Actions"
-        git config --global user.email "actions@github.com"
-
-        git add .
-
-        if git diff --cached --quiet; then
-          echo "No changes to commit"
-          exit 0
-        fi
-
-        git commit -m "📝 Update certificate statuses [$(date +'%Y-%m-%d %H:%M')]"
-
-        # 🔥 Pull latest changes BEFORE pushing
-        git pull origin main --rebase -X ours
-
-        # 🚀 Push safely
-        git push origin main
-\\r'}"
+          name="$(printf '%s' "$name" | tr -d '\r')"
           [[ -z "$name" ]] && continue
 
           if [[ "$name" == "." || "$name" == ".." || "$name" == */* || "$name" == *\\* ]]; then
