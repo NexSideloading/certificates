@@ -96,6 +96,8 @@ def get_certificate_status(cert_name, no_p12=False):
         p12_files = []
     else:
         cert_dir = Path(cert_name)
+        if not cert_dir.is_dir() and (Path("local") / cert_name).is_dir():
+            cert_dir = Path("local") / cert_name
         # Find the .p12 and .mobileprovision files
         p12_files = list(cert_dir.glob("*.p12"))
         mp_files = list(cert_dir.glob("*.mobileprovision"))
@@ -410,6 +412,8 @@ def delete_certificate(company, no_p12=False):
                 return False
         else:
             cert_dir = Path(company)
+            if not cert_dir.is_dir() and (Path("local") / company).is_dir():
+                cert_dir = Path("local") / company
             if cert_dir.exists() and cert_dir.is_dir():
                 shutil.rmtree(cert_dir)
                 print(f"  🗑️ Deleted expired certificate folder: {cert_dir}")
