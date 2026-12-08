@@ -65,8 +65,8 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates missing P12
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
-| HANSSEM | | | |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
+| HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 19 01:41:19 2027 GMT |
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
