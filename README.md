@@ -65,35 +65,35 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates missing P12
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
+| McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
+| Zhongshan Securities Co., Ltd | ✅ Signed | Nov 9 07:23:34 2026 GMT | Nov 9 07:23:34 2027 GMT |
+| L3 Technologies, INC | ✅ Signed | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
+| Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
+| JINZHONG BANK CO., LTD | ✅ Signed | Sep 28 15:00:00 2026 GMT | Sep 28 15:00:00 2027 GMT |
+| BMW Brilliance Automotive Ltd | ✅ Signed | Sep 9 02:05:48 2026 GMT | Sep 9 02:05:48 2027 GMT |
+| Saic General Motors co., Ltd | ✅ Signed | Sep 4 07:46:07 2026 GMT | Sep 4 07:46:07 2027 GMT |
+| LEE KUM KEE (INTERNATIONAL) LTD | ✅ Signed | Jul 17 01:36:07 2026 GMT | Jul 17 01:36:07 2027 GMT |
+| AKBANK A.S | ✅ Signed | Jul 9 08:57:38 2026 GMT | Jul 9 08:57:38 2027 GMT |
 | HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
+| Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
+| AXA SPDB Investment Managers Co., Ltd | ✅ Signed | Jun 19 02:45:19 2026 GMT | Jun 19 02:45:19 2027 GMT |
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
+| Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
+| Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
+| Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
+| Liftoff Mobile, Inc | ✅ Signed | Apr 30 03:04:20 2026 GMT | Apr 30 03:04:20 2027 GMT |
 | Naravision Co., Ltd | ✅ Signed | Apr 17 04:32:38 2026 GMT | Apr 17 04:32:38 2027 GMT |
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
+| Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
-| AKBANK A.S | | | |
-| Liftoff Mobile, Inc | | | |
-| LEE KUM KEE (INTERNATIONAL) LTD | | | |
-| L3 Technologies, INC | | | |
-| AXA SPDB Investment Managers Co., Ltd | | | |
-| Shandong Inspur Software Co., Ltd | | | |
-| Saic General Motors co., Ltd | | | |
-| Zhongshan Securities Co., Ltd | | | |
-| Kingnet Technology (HK) Limited | | | |
-| SDIC TAIKANG TRUST Co.,LTD | | | |
-| BMW Brilliance Automotive Ltd | | | |
-| Guangzhou Sanjing Electric Co., Ltd | | | |
-| JINZHONG BANK CO., LTD | | | |
-| McDonald's (China) Co., Ltd | | | |
-| Adobe Systems Inc | | | |
-| Toyota Internet (Beijing) Technology Development Co., Ltd | | | |
-| Wuxi Little Swan Co.Ltd | | | |
+| SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
 
 ---
 
