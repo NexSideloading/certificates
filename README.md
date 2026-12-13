@@ -96,11 +96,11 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
+| DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| DONG A PHARM.CO.,LTD | ⚠️ Status: Unknown | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 
 ---
 
