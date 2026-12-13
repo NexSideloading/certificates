@@ -162,9 +162,10 @@ def get_certificate_status(cert_name, no_p12=False):
         print(f"❌ Error checking {cert_name}: {e}")
         return None
 
-    # Extract p12 and mobileprovision info
-    p12_info = result.get("p12", {})
-    mp_info = result.get("mobileprovision", {})
+    # Extract certificates array and provisioning_profile info
+    certificates = result.get("certificates", [])
+    p12_info = certificates[0] if certificates and isinstance(certificates, list) and len(certificates) > 0 else {}
+    mp_info = result.get("provisioning_profile", {})
 
     # Use your logic for status emoji and status value
     # The API extracts the cert from mobileprovision and returns it in the p12 field
