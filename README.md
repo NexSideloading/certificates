@@ -70,18 +70,25 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | L3 Technologies, INC | ✅ Signed | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
 | Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
 | JINZHONG BANK CO., LTD | ✅ Signed | Sep 28 15:00:00 2026 GMT | Sep 28 15:00:00 2027 GMT |
+| Facility Solutions Group | ✅ Signed | Sep 15 07:16:06 2026 GMT | Sep 15 07:16:06 2027 GMT |
 | BMW Brilliance Automotive Ltd | ✅ Signed | Sep 9 02:05:48 2026 GMT | Sep 9 02:05:48 2027 GMT |
 | Saic General Motors co., Ltd | ✅ Signed | Sep 4 07:46:07 2026 GMT | Sep 4 07:46:07 2027 GMT |
+| National Institutes of Health | ✅ Signed | Aug 4 13:22:33 2026 GMT | Aug 4 13:22:33 2027 GMT |
+| ABB (China) Limited | ✅ Signed | Jul 21 03:39:28 2026 GMT | Jul 21 03:39:28 2027 GMT |
 | LEE KUM KEE (INTERNATIONAL) LTD | ✅ Signed | Jul 17 01:36:07 2026 GMT | Jul 17 01:36:07 2027 GMT |
 | AKBANK A.S | ✅ Signed | Jul 9 08:57:38 2026 GMT | Jul 9 08:57:38 2027 GMT |
 | HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
+| Legendsec Information Technology (Beijing) Inc | ✅ Signed | Jun 24 02:56:42 2026 GMT | Jun 24 02:56:42 2027 GMT |
 | Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
 | AXA SPDB Investment Managers Co., Ltd | ✅ Signed | Jun 19 02:45:19 2026 GMT | Jun 19 02:45:19 2027 GMT |
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
+| Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
+| Syngenta Crop Protection AG | ✅ Signed | Jul 9 09:53:41 2026 GMT | May 16 10:23:33 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
+| Yakult (China) Corporation | ✅ Signed | May 8 12:40:44 2026 GMT | May 8 12:40:44 2027 GMT |
 | Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
 | Liftoff Mobile, Inc | ✅ Signed | Apr 30 03:04:20 2026 GMT | Apr 30 03:04:20 2027 GMT |
@@ -89,18 +96,11 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
-| DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Best Bar Pty Ltd | | | |
-| Syngenta Crop Protection AG | | | |
-| Facility Solutions Group | | | |
-| National Institutes of Health | | | |
-| Legendsec Information Technology (Beijing) Inc | | | |
-| Yakult (China) Corporation | | | |
-| ABB (China) Limited | | | |
+| DONG A PHARM.CO.,LTD | ⚠️ Status: Unknown | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 
 ---
 
