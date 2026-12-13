@@ -77,6 +77,23 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
+| AKBANK A.S | | | |
+| Liftoff Mobile, Inc | | | |
+| LEE KUM KEE (INTERNATIONAL) LTD | | | |
+| L3 Technologies, INC | | | |
+| AXA SPDB Investment Managers Co., Ltd | | | |
+| Shandong Inspur Software Co., Ltd | | | |
+| Saic General Motors co., Ltd | | | |
+| Zhongshan Securities Co., Ltd | | | |
+| Kingnet Technology (HK) Limited | | | |
+| SDIC TAIKANG TRUST Co.,LTD | | | |
+| BMW Brilliance Automotive Ltd | | | |
+| Guangzhou Sanjing Electric Co., Ltd | | | |
+| JINZHONG BANK CO., LTD | | | |
+| McDonald's (China) Co., Ltd | | | |
+| Adobe Systems Inc | | | |
+| Toyota Internet (Beijing) Technology Development Co., Ltd | | | |
+| Wuxi Little Swan Co.Ltd | | | |
 
 ---
 
