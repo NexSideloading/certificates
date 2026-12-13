@@ -93,6 +93,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
 | Liftoff Mobile, Inc | ✅ Signed | Apr 30 03:04:20 2026 GMT | Apr 30 03:04:20 2027 GMT |
 | Naravision Co., Ltd | ✅ Signed | Apr 17 04:32:38 2026 GMT | Apr 17 04:32:38 2027 GMT |
+| Midea Group Co., Ltd | ✅ Signed | Apr 8 02:55:48 2026 GMT | Apr 8 02:55:48 2027 GMT |
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
@@ -101,7 +102,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Midea Group Co., Ltd | | | |
 
 ---
 
