@@ -132,7 +132,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | FPT TELECOM JOINT STOCK COMPANY | Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Grant Thornton Advisory Private Limited | Signed | Dec 17 06:02:36 2025 GMT | Dec 17 06:02:36 2026 GMT |
 | LANTRO S PTE. LTD. |  |  |  |
 | Magnetic Media Network S.P.A. |  |  |  |
 
