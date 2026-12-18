@@ -70,7 +70,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
 | Zhongshan Securities Co., Ltd | ✅ Signed | Nov 9 07:23:34 2026 GMT | Nov 9 07:23:34 2027 GMT |
 | M:S BADER AL MULLA & BROTHERS CO. W.L.L | ✅ Signed | Nov 26 09:52:15 2026 GMT | Nov 4 10:51:20 2027 GMT |
-| L3 Technologies, INC | ✅ Signed | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
 | Yonhap News Agency | ✅ Signed | Oct 16 00:01:47 2026 GMT | Oct 16 00:01:47 2027 GMT |
 | CJ Freshway Corporation | ✅ Signed | Oct 13 01:54:43 2026 GMT | Oct 13 01:54:43 2027 GMT |
 | SK intellix Co., Ltd | ✅ Signed | Oct 12 07:42:28 2026 GMT | Oct 12 07:42:28 2027 GMT |
@@ -168,6 +167,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
+| L3 Technologies, INC | ❌ Revoked | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
 
 ---
 
