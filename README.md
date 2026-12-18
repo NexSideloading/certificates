@@ -64,12 +64,17 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates missing P12
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
+| HYUNDAI DEVELOPMENT COMPANY | ✅ Signed | Dec 2 22:45:15 2026 GMT | Dec 2 22:45:15 2027 GMT |
 | Suofeiya Home Collection Co., Ltd | ✅ Signed | Nov 26 09:13:24 2026 GMT | Nov 26 09:13:24 2027 GMT |
 | McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
 | Zhongshan Securities Co., Ltd | ✅ Signed | Nov 9 07:23:34 2026 GMT | Nov 9 07:23:34 2027 GMT |
 | M_S BADER AL MULLA & BROTHERS CO. W.L.L | ✅ Signed | Nov 26 09:52:15 2026 GMT | Nov 4 10:51:20 2027 GMT |
 | L3 Technologies, INC | ✅ Signed | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
+| Yonhap News Agency | ✅ Signed | Oct 16 00:01:47 2026 GMT | Oct 16 00:01:47 2027 GMT |
+| CJ Freshway Corporation | ✅ Signed | Oct 13 01:54:43 2026 GMT | Oct 13 01:54:43 2027 GMT |
+| SK intellix Co., Ltd | ✅ Signed | Oct 12 07:42:28 2026 GMT | Oct 12 07:42:28 2027 GMT |
 | Senseonics Incorporated | ✅ Signed | Oct 9 17:26:23 2026 GMT | Oct 9 17:26:23 2027 GMT |
+| HDFC Life Insurance Company Limited | ✅ Signed | Oct 7 10:03:17 2026 GMT | Oct 7 10:03:17 2027 GMT |
 | Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
 | JINZHONG BANK CO., LTD | ✅ Signed | Sep 28 15:00:00 2026 GMT | Sep 28 15:00:00 2027 GMT |
 | SCREEN SPE SINGAPORE Pte. Ltd | ✅ Signed | Sep 15 10:14:38 2026 GMT | Sep 15 10:14:38 2027 GMT |
@@ -81,9 +86,11 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | IFS World Operations AB | ✅ Signed | Aug 24 09:35:34 2026 GMT | Aug 24 09:35:34 2027 GMT |
 | Crawford  Company | ✅ Signed | Aug 5 17:24:12 2026 GMT | Aug 5 17:24:12 2027 GMT |
 | National Institutes of Health | ✅ Signed | Aug 4 13:22:33 2026 GMT | Aug 4 13:22:33 2027 GMT |
+| The University of Iowa | ✅ Signed | Jul 24 15:50:39 2026 GMT | Jul 24 15:50:39 2027 GMT |
 | Korea Lands | ✅ Signed | Jul 23 04:20:44 2026 GMT | Jul 23 04:20:44 2027 GMT |
 | ABB (China) Limited | ✅ Signed | Jul 21 03:39:28 2026 GMT | Jul 21 03:39:28 2027 GMT |
 | LEE KUM KEE (INTERNATIONAL) LTD | ✅ Signed | Jul 17 01:36:07 2026 GMT | Jul 17 01:36:07 2027 GMT |
+| SGS Group Management SA | ✅ Signed | Jul 13 07:13:06 2026 GMT | Jul 13 07:13:06 2027 GMT |
 | AKBANK A.S | ✅ Signed | Jul 9 08:57:38 2026 GMT | Jul 9 08:57:38 2027 GMT |
 | Taipei Veterans General Hospital | ✅ Signed | Jul 8 02:42:45 2026 GMT | Jul 8 02:42:45 2027 GMT |
 | HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
@@ -95,25 +102,30 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Hunet Co. Ltd | ✅ Signed | Jun 9 08:17:42 2026 GMT | Jun 9 08:17:42 2027 GMT |
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
+| Metropolitan Transportation Authority | ✅ Signed | Jun 2 15:07:37 2026 GMT | Jun 2 15:07:37 2027 GMT |
 | Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
 | Cyber Internet Services Private Ltd | ✅ Signed | May 19 06:00:02 2026 GMT | May 19 06:00:02 2027 GMT |
 | Syngenta Crop Protection AG | ✅ Signed | Jul 9 09:53:41 2026 GMT | May 16 10:23:33 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
+| BAOSTEEL GROUP CORPORATION | ✅ Signed | May 11 01:44:54 2026 GMT | May 11 01:44:54 2027 GMT |
 | Maruti Suzuki India Limited 3 | ✅ Signed | Oct 27 11:30:36 2026 GMT | May 9 04:26:52 2027 GMT |
 | Yakult (China) Corporation | ✅ Signed | May 8 12:40:44 2026 GMT | May 8 12:40:44 2027 GMT |
 | Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
 | Liftoff Mobile, Inc | ✅ Signed | Apr 30 03:04:20 2026 GMT | Apr 30 03:04:20 2027 GMT |
+| HANSOL INTICUBE CO,. LTD | ✅ Signed | Apr 23 06:42:00 2026 GMT | Apr 23 06:42:00 2027 GMT |
 | Naravision Co., Ltd | ✅ Signed | Apr 17 04:32:38 2026 GMT | Apr 17 04:32:38 2027 GMT |
 | Midea Group Co., Ltd | ✅ Signed | Apr 8 02:55:48 2026 GMT | Apr 8 02:55:48 2027 GMT |
 | TAP DOAN BAO VIETBAO VIET HOLDINGS | ✅ Signed | Apr 2 08:22:49 2026 GMT | Apr 2 08:22:49 2027 GMT |
+| JUSPAY TECHNOLOGIES PRIVATE LIMITED | ✅ Signed | Mar 30 09:54:16 2026 GMT | Mar 30 09:54:16 2027 GMT |
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | KDS GARMENTS INDUSTRIES LIMITED | ✅ Signed | Mar 28 08:09:14 2026 GMT | Mar 28 08:09:14 2027 GMT |
 | LANTRO S PTE. LTD | ✅ Signed | Mar 25 06:30:47 2026 GMT | Mar 25 06:30:47 2027 GMT |
 | UNIVERA BILGISAYAR SISTEMLERI SANAYI VE TICARET A S | ✅ Signed | Mar 17 11:51:03 2026 GMT | Mar 17 11:51:03 2027 GMT |
 | Valores Corporativos Softtek SA. de CV | ✅ Signed | Mar 9 17:08:33 2026 GMT | Mar 9 17:08:33 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
+| Chongqing Changan Automobile Company Limited | ✅ Signed | Mar 4 08:43:47 2026 GMT | Mar 4 08:43:47 2027 GMT |
 | JUSUNG ENGINEERING CO. LTD | ✅ Signed | Mar 3 06:35:41 2026 GMT | Mar 3 06:35:41 2027 GMT |
 | The Saudi British Bank | ✅ Signed | Apr 28 13:02:54 2026 GMT | Mar 1 08:38:28 2027 GMT |
 | Astra International PT Tbk | ✅ Signed | Apr 2 04:19:26 2026 GMT | Feb 28 05:05:36 2027 GMT |
@@ -124,6 +136,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
 | Shenzhen Airport Group Co. Ltd | ✅ Signed | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 | Virtual Systems Solutions Inc | ✅ Signed | Jan 29 17:01:23 2026 GMT | Jan 29 17:01:23 2027 GMT |
+| EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) | ✅ Signed | Jan 28 13:45:53 2026 GMT | Jan 28 13:45:53 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Ooredoo Q.S.C | ✅ Signed | Jan 19 10:04:49 2026 GMT | Jan 19 10:04:49 2027 GMT |
 | Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
@@ -132,28 +145,15 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
+| Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| HDFC Life Insurance Company Limited |  |  |  |
-| The University of Iowa |  |  |  |
 | Encore Field Marketing Solutions Inc |  |  |  |
 | Lotte Engineering & Construction Co., Ltd |  |  |  |
-| Metropolitan Transportation Authority |  |  |  |
 | CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD |  |  |  |
-| Yonhap News Agency |  |  |  |
-| JUSPAY TECHNOLOGIES PRIVATE LIMITED |  |  |  |
 | POSCO Co., Ltd |  |  |  |
-| Chongqing Changan Automobile Company Limited |  |  |  |
-| CJ Freshway Corporation |  |  |  |
-| BAOSTEEL GROUP CORPORATION |  |  |  |
 | Samsung Electronics Co., Ltd |  |  |  |
-| EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) |  |  |  |
 | Beijing Lenovo Software Co., Ltd |  |  |  |
-| HYUNDAI DEVELOPMENT COMPANY |  |  |  |
-| SGS Group Management SA |  |  |  |
-| Comviva Technologies Limited |  |  |  |
-| HANSOL INTICUBE CO,. LTD |  |  |  |
-| SK intellix Co., Ltd |  |  |  |
 | National_Petroleum_and_natural_gas_pipeline_network_Group_Co_,_Ltd |  |  |  |
 
 ---
