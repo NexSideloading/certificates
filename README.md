@@ -69,7 +69,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Suofeiya Home Collection Co., Ltd | ✅ Signed | Nov 26 09:13:24 2026 GMT | Nov 26 09:13:24 2027 GMT |
 | McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
 | Zhongshan Securities Co., Ltd | ✅ Signed | Nov 9 07:23:34 2026 GMT | Nov 9 07:23:34 2027 GMT |
-| M:S BADER AL MULLA & BROTHERS CO. W.L.L | Signed | Nov 26 09:52:15 2026 GMT | Nov 4 10:51:20 2027 GMT |
+| M:S BADER AL MULLA & BROTHERS CO. W.L.L | ✅ Signed | Nov 26 09:52:15 2026 GMT | Nov 4 10:51:20 2027 GMT |
 | L3 Technologies, INC | ✅ Signed | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
 | Yonhap News Agency | ✅ Signed | Oct 16 00:01:47 2026 GMT | Oct 16 00:01:47 2027 GMT |
 | CJ Freshway Corporation | ✅ Signed | Oct 13 01:54:43 2026 GMT | Oct 13 01:54:43 2027 GMT |
