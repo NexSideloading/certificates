@@ -64,6 +64,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates missing P12
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
+| Beijing Lenovo Software Co., Ltd | ✅ Signed | Dec 14 00:20:18 2026 GMT | Dec 14 00:20:18 2027 GMT |
 | HYUNDAI DEVELOPMENT COMPANY | ✅ Signed | Dec 2 22:45:15 2026 GMT | Dec 2 22:45:15 2027 GMT |
 | Suofeiya Home Collection Co., Ltd | ✅ Signed | Nov 26 09:13:24 2026 GMT | Nov 26 09:13:24 2027 GMT |
 | McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
@@ -75,6 +76,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | SK intellix Co., Ltd | ✅ Signed | Oct 12 07:42:28 2026 GMT | Oct 12 07:42:28 2027 GMT |
 | Senseonics Incorporated | ✅ Signed | Oct 9 17:26:23 2026 GMT | Oct 9 17:26:23 2027 GMT |
 | HDFC Life Insurance Company Limited | ✅ Signed | Oct 7 10:03:17 2026 GMT | Oct 7 10:03:17 2027 GMT |
+| CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD | ✅ Signed | Oct 6 10:50:56 2026 GMT | Oct 6 10:50:56 2027 GMT |
 | Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
 | JINZHONG BANK CO., LTD | ✅ Signed | Sep 28 15:00:00 2026 GMT | Sep 28 15:00:00 2027 GMT |
 | SCREEN SPE SINGAPORE Pte. Ltd | ✅ Signed | Sep 15 10:14:38 2026 GMT | Sep 15 10:14:38 2027 GMT |
@@ -97,6 +99,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
 | Legendsec Information Technology (Beijing) Inc | ✅ Signed | Jun 24 02:56:42 2026 GMT | Jun 24 02:56:42 2027 GMT |
 | Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
+| Lotte Engineering & Construction Co., Ltd | ✅ Signed | Jun 19 06:47:14 2026 GMT | Jun 19 06:47:14 2027 GMT |
 | AXA SPDB Investment Managers Co., Ltd | ✅ Signed | Jun 19 02:45:19 2026 GMT | Jun 19 02:45:19 2027 GMT |
 | ACE INA Holdings Inc | ✅ Signed | Jun 11 11:35:49 2026 GMT | Jun 11 11:35:49 2027 GMT |
 | Hunet Co. Ltd | ✅ Signed | Jun 9 08:17:42 2026 GMT | Jun 9 08:17:42 2027 GMT |
@@ -149,12 +152,8 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Encore Field Marketing Solutions Inc |  |  |  |
-| Lotte Engineering & Construction Co., Ltd |  |  |  |
-| CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD |  |  |  |
 | POSCO Co., Ltd |  |  |  |
 | Samsung Electronics Co., Ltd |  |  |  |
-| Beijing Lenovo Software Co., Ltd |  |  |  |
 | National_Petroleum_and_natural_gas_pipeline_network_Group_Co_,_Ltd |  |  |  |
 
 ---
