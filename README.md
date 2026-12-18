@@ -167,7 +167,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| L3 Technologies, INC | ❌ Revoked | Oct 20 15:37:02 2026 GMT | Oct 20 15:37:02 2027 GMT |
 
 ---
 
