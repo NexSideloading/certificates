@@ -134,6 +134,27 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
+| HDFC Life Insurance Company Limited |  |  |  |
+| The University of Iowa |  |  |  |
+| Encore Field Marketing Solutions Inc |  |  |  |
+| Lotte Engineering & Construction Co., Ltd |  |  |  |
+| Metropolitan Transportation Authority |  |  |  |
+| CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD |  |  |  |
+| Yonhap News Agency |  |  |  |
+| JUSPAY TECHNOLOGIES PRIVATE LIMITED |  |  |  |
+| POSCO Co., Ltd |  |  |  |
+| Chongqing Changan Automobile Company Limited |  |  |  |
+| CJ Freshway Corporation |  |  |  |
+| BAOSTEEL GROUP CORPORATION |  |  |  |
+| Samsung Electronics Co., Ltd |  |  |  |
+| EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) |  |  |  |
+| Beijing Lenovo Software Co., Ltd |  |  |  |
+| HYUNDAI DEVELOPMENT COMPANY |  |  |  |
+| SGS Group Management SA |  |  |  |
+| Comviva Technologies Limited |  |  |  |
+| HANSOL INTICUBE CO,. LTD |  |  |  |
+| SK intellix Co., Ltd |  |  |  |
+| National_Petroleum_and_natural_gas_pipeline_network_Group_Co_,_Ltd |  |  |  |
 
 ---
 
