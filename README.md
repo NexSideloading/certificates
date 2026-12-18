@@ -128,6 +128,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | KDS GARMENTS INDUSTRIES LIMITED | ✅ Signed | Mar 28 08:09:14 2026 GMT | Mar 28 08:09:14 2027 GMT |
 | LANTRO S PTE. LTD | ✅ Signed | Mar 25 06:30:47 2026 GMT | Mar 25 06:30:47 2027 GMT |
 | UNIVERA BILGISAYAR SISTEMLERI SANAYI VE TICARET A S | ✅ Signed | Mar 17 11:51:03 2026 GMT | Mar 17 11:51:03 2027 GMT |
+| POSCO Co., Ltd | ✅ Signed | Mar 12 01:49:55 2026 GMT | Mar 12 01:49:55 2027 GMT |
 | Valores Corporativos Softtek SA. de CV | ✅ Signed | Mar 9 17:08:33 2026 GMT | Mar 9 17:08:33 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | Chongqing Changan Automobile Company Limited | ✅ Signed | Mar 4 08:43:47 2026 GMT | Mar 4 08:43:47 2027 GMT |
