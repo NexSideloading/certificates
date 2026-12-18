@@ -149,6 +149,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Copart Inc | ✅ Signed | Feb 23 18:20:25 2026 GMT | Feb 23 18:20:25 2027 GMT |
 | CS Wholesale Grocers Inc | ✅ Signed | Feb 19 23:15:06 2026 GMT | Feb 19 23:15:06 2027 GMT |
 | American Electric Power Service Corporation Enterprise | ✅ Signed | Feb 18 16:33:09 2026 GMT | Feb 18 16:33:09 2027 GMT |
+| ISM INTERPRETARIAT | ✅ Signed | Feb 15 19:19:43 2026 GMT | Feb 15 19:19:43 2027 GMT |
 | The Korea Securities Finance Corporation | ✅ Signed | Feb 6 00:17:20 2026 GMT | Feb 6 00:17:20 2027 GMT |
 | Magnetic Media Network S.P.A | ✅ Signed | Feb 5 13:38:45 2026 GMT | Feb 5 13:38:45 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
@@ -167,7 +168,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| ISM INTERPRETARIAT |  |  |  |
 
 ---
 
