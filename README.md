@@ -110,6 +110,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | TAP DOAN BAO VIETBAO VIET HOLDINGS | ✅ Signed | Apr 2 08:22:49 2026 GMT | Apr 2 08:22:49 2027 GMT |
 | ZheJiang BaoXiNiao Garment Co Ltd | ✅ Signed | Mar 30 05:35:44 2026 GMT | Mar 30 05:35:44 2027 GMT |
 | KDS GARMENTS INDUSTRIES LIMITED | ✅ Signed | Mar 28 08:09:14 2026 GMT | Mar 28 08:09:14 2027 GMT |
+| LANTRO S PTE. LTD | ✅ Signed | Mar 25 06:30:47 2026 GMT | Mar 25 06:30:47 2027 GMT |
 | UNIVERA BILGISAYAR SISTEMLERI SANAYI VE TICARET A S | ✅ Signed | Mar 17 11:51:03 2026 GMT | Mar 17 11:51:03 2027 GMT |
 | Valores Corporativos Softtek SA. de CV | ✅ Signed | Mar 9 17:08:33 2026 GMT | Mar 9 17:08:33 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
@@ -119,6 +120,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Copart Inc | ✅ Signed | Feb 23 18:20:25 2026 GMT | Feb 23 18:20:25 2027 GMT |
 | CS Wholesale Grocers Inc | ✅ Signed | Feb 19 23:15:06 2026 GMT | Feb 19 23:15:06 2027 GMT |
 | The Korea Securities Finance Corporation | ✅ Signed | Feb 6 00:17:20 2026 GMT | Feb 6 00:17:20 2027 GMT |
+| Magnetic Media Network S.P.A | ✅ Signed | Feb 5 13:38:45 2026 GMT | Feb 5 13:38:45 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
 | Shenzhen Airport Group Co. Ltd | ✅ Signed | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 | Virtual Systems Solutions Inc | ✅ Signed | Jan 29 17:01:23 2026 GMT | Jan 29 17:01:23 2027 GMT |
@@ -132,8 +134,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| LANTRO S PTE. LTD |  |  |  |
-| Magnetic Media Network S.P.A |  |  |  |
 
 ---
 
