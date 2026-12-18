@@ -86,6 +86,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | BMW Brilliance Automotive Ltd | ✅ Signed | Sep 9 02:05:48 2026 GMT | Sep 9 02:05:48 2027 GMT |
 | Reliance Industries Ltd | ✅ Signed | Sep 7 08:15:32 2026 GMT | Sep 7 08:15:32 2027 GMT |
 | Saic General Motors co., Ltd | ✅ Signed | Sep 4 07:46:07 2026 GMT | Sep 4 07:46:07 2027 GMT |
+| PepsiCo, Inc. (Ent 3) | ✅ Signed | Aug 26 10:24:37 2026 GMT | Aug 26 10:24:37 2027 GMT |
 | IFS World Operations AB | ✅ Signed | Aug 24 09:35:34 2026 GMT | Aug 24 09:35:34 2027 GMT |
 | Crawford  Company | ✅ Signed | Aug 5 17:24:12 2026 GMT | Aug 5 17:24:12 2027 GMT |
 | National Institutes of Health | ✅ Signed | Aug 4 13:22:33 2026 GMT | Aug 4 13:22:33 2027 GMT |
@@ -154,7 +155,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| PepsiCo, Inc. (Ent 3) | ⚠️ Status: Unknown | Aug 26 10:24:37 2026 GMT | Aug 26 10:24:37 2027 GMT |
 
 ---
 
