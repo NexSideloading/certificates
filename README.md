@@ -105,6 +105,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Metropolitan Transportation Authority | ✅ Signed | Jun 2 15:07:37 2026 GMT | Jun 2 15:07:37 2027 GMT |
 | Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
+| Encore Field Marketing Solutions Inc | ✅ Signed | May 19 18:34:53 2026 GMT | May 19 18:34:53 2027 GMT |
 | Cyber Internet Services Private Ltd | ✅ Signed | May 19 06:00:02 2026 GMT | May 19 06:00:02 2027 GMT |
 | Syngenta Crop Protection AG | ✅ Signed | Jul 9 09:53:41 2026 GMT | May 16 10:23:33 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
