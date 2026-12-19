@@ -38,6 +38,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
+| Yonsei Medical Center | | | |
 | Chengdu Railway Bureau | ❌ Revoked | Oct 2 12:12:27 2026 GMT | Oct 2 12:12:27 2027 GMT |
 | Ecolab Inc (epiddev) | ❌ Revoked | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
 | Ecolab Inc (epidqa) | ❌ Revoked | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
@@ -156,7 +157,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) | ✅ Signed | Jan 28 13:45:53 2026 GMT | Jan 28 13:45:53 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
 | Ooredoo Q.S.C | ✅ Signed | Jan 19 10:04:49 2026 GMT | Jan 19 10:04:49 2027 GMT |
-| Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Hong Leong Bank Berhad | ✅ Signed | Apr 10 07:20:09 2026 GMT | Jan 17 06:37:41 2027 GMT |
 | Hyundai Marine  Fire Insurance Co. Ltd | ✅ Signed | Jan 14 01:02:20 2026 GMT | Jan 14 01:02:20 2027 GMT |
 | Wuxi Little Swan Co.Ltd | ✅ Signed | Jan 12 03:29:48 2026 GMT | Jan 12 03:29:48 2027 GMT |
