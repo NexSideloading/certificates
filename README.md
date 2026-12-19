@@ -38,7 +38,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
-| Yonsei Medical Center | | | |
+| Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Chengdu Railway Bureau | ❌ Revoked | Oct 2 12:12:27 2026 GMT | Oct 2 12:12:27 2027 GMT |
 | Ecolab Inc (epiddev) | ❌ Revoked | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
 | Ecolab Inc (epidqa) | ❌ Revoked | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
@@ -139,6 +139,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | KDS GARMENTS INDUSTRIES LIMITED | ✅ Signed | Mar 28 08:09:14 2026 GMT | Mar 28 08:09:14 2027 GMT |
 | LANTRO S PTE. LTD | ✅ Signed | Mar 25 06:30:47 2026 GMT | Mar 25 06:30:47 2027 GMT |
 | UNIVERA BILGISAYAR SISTEMLERI SANAYI VE TICARET A S | ✅ Signed | Mar 17 11:51:03 2026 GMT | Mar 17 11:51:03 2027 GMT |
+| POSCO Co., Ltd | ✅ Signed | Mar 12 01:49:55 2026 GMT | Mar 12 01:49:55 2027 GMT |
 | Valores Corporativos Softtek SA. de CV | ✅ Signed | Mar 9 17:08:33 2026 GMT | Mar 9 17:08:33 2027 GMT |
 | Beiersdorf Shared Services GmbH | ✅ Signed | Mar 9 07:46:10 2026 GMT | Mar 9 07:46:10 2027 GMT |
 | Chongqing Changan Automobile Company Limited | ✅ Signed | Mar 4 08:43:47 2026 GMT | Mar 4 08:43:47 2027 GMT |
@@ -166,7 +167,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| POSCO Co., Ltd | ⚠️ Status: Unknown | Mar 12 01:49:55 2026 GMT | Mar 12 01:49:55 2027 GMT |
 
 ---
 
