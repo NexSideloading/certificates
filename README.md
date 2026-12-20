@@ -74,6 +74,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Hana TI Company Ltd | ✅ Signed | Nov 19 05:32:55 2026 GMT | Nov 19 05:32:55 2027 GMT |
 | McDonald's (China) Co., Ltd | ✅ Signed | Nov 19 01:57:36 2026 GMT | Nov 19 01:57:36 2027 GMT |
 | Zhongshan Securities Co., Ltd | ✅ Signed | Nov 9 07:23:34 2026 GMT | Nov 9 07:23:34 2027 GMT |
+| S.M.Entertainment Co., Ltd | ✅ Signed | Nov 7 14:02:11 2026 GMT | Nov 7 14:02:11 2027 GMT |
 | M:S BADER AL MULLA & BROTHERS CO. W.L.L | ✅ Signed | Nov 26 09:52:15 2026 GMT | Nov 4 10:51:20 2027 GMT |
 | Master Proxy Co | ✅ Signed | Oct 26 15:25:15 2026 GMT | Oct 26 10:51:03 2027 GMT |
 | Yonhap News Agency | ✅ Signed | Oct 16 00:01:47 2026 GMT | Oct 16 00:01:47 2027 GMT |
@@ -182,7 +183,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| S.M.Entertainment Co., Ltd |  |  |  |
 
 ---
 
