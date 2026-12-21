@@ -103,7 +103,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Crawford  Company | ✅ Signed | Aug 5 17:24:12 2026 GMT | Aug 5 17:24:12 2027 GMT |
 | National Institutes of Health | ✅ Signed | Aug 4 13:22:33 2026 GMT | Aug 4 13:22:33 2027 GMT |
 | The University of Iowa | ✅ Signed | Jul 24 15:50:39 2026 GMT | Jul 24 15:50:39 2027 GMT |
-| Korea Lands | ✅ Signed | Jul 23 04:20:44 2026 GMT | Jul 23 04:20:44 2027 GMT |
 | ABB (China) Limited | ✅ Signed | Jul 21 03:39:28 2026 GMT | Jul 21 03:39:28 2027 GMT |
 | LEE KUM KEE (INTERNATIONAL) LTD | ✅ Signed | Jul 17 01:36:07 2026 GMT | Jul 17 01:36:07 2027 GMT |
 | Ironone Technologies | ✅ Signed | Jul 14 09:54:19 2026 GMT | Jul 14 09:54:19 2027 GMT |
