@@ -135,6 +135,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
 | CJ Foodville CORP | ✅ Signed | May 4 08:43:29 2026 GMT | May 4 08:43:29 2027 GMT |
+| Otis Elevator Company | ✅ Signed | Apr 30 20:18:16 2026 GMT | Apr 30 20:18:16 2027 GMT |
 | Liftoff Mobile, Inc | ✅ Signed | Apr 30 03:04:20 2026 GMT | Apr 30 03:04:20 2027 GMT |
 | AT&T | ✅ Signed | Apr 24 20:12:34 2026 GMT | Apr 24 20:12:34 2027 GMT |
 | HANSOL INTICUBE CO,. LTD | ✅ Signed | Apr 23 06:42:00 2026 GMT | Apr 23 06:42:00 2027 GMT |
@@ -181,7 +182,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Otis Elevator Company | ⚠️ Status: Unknown | Apr 30 20:18:16 2026 GMT | Apr 30 20:18:16 2027 GMT |
 
 ---
 
