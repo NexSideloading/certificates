@@ -98,6 +98,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Reliance Industries Ltd | ✅ Signed | Sep 7 08:15:32 2026 GMT | Sep 7 08:15:32 2027 GMT |
 | Saic General Motors co., Ltd | ✅ Signed | Sep 4 07:46:07 2026 GMT | Sep 4 07:46:07 2027 GMT |
 | PepsiCo, Inc. (Ent 3) | ✅ Signed | Aug 26 10:24:37 2026 GMT | Aug 26 10:24:37 2027 GMT |
+| IFS World Operations AB | ✅ Signed | Aug 24 09:35:34 2026 GMT | Aug 24 09:35:34 2027 GMT |
 | China Eastern Airlines Co., Ltd | ✅ Signed | Aug 14 05:42:39 2026 GMT | Aug 14 05:42:39 2027 GMT |
 | Crawford  Company | ✅ Signed | Aug 5 17:24:12 2026 GMT | Aug 5 17:24:12 2027 GMT |
 | National Institutes of Health | ✅ Signed | Aug 4 13:22:33 2026 GMT | Aug 4 13:22:33 2027 GMT |
@@ -112,7 +113,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
 | Legendsec Information Technology (Beijing) Inc | ✅ Signed | Jun 24 02:56:42 2026 GMT | Jun 24 02:56:42 2027 GMT |
-| Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
 | Lotte Engineering & Construction Co., Ltd | ✅ Signed | Jun 19 06:47:14 2026 GMT | Jun 19 06:47:14 2027 GMT |
 | AXA SPDB Investment Managers Co., Ltd | ✅ Signed | Jun 19 02:45:19 2026 GMT | Jun 19 02:45:19 2027 GMT |
 | ACE INA Holdings Inc | ✅ Signed | Jun 11 11:35:49 2026 GMT | Jun 11 11:35:49 2027 GMT |
@@ -181,7 +181,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| IFS World Operations AB | ⚠️ Status: Unknown | Aug 24 09:35:34 2026 GMT | Aug 24 09:35:34 2027 GMT |
+| Kingnet Technology (HK) Limited | ⚠️ Status: Unknown | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
 
 ---
 
