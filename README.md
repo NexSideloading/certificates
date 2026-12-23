@@ -113,6 +113,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
 | Legendsec Information Technology (Beijing) Inc | ✅ Signed | Jun 24 02:56:42 2026 GMT | Jun 24 02:56:42 2027 GMT |
+| Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
 | Lotte Engineering & Construction Co., Ltd | ✅ Signed | Jun 19 06:47:14 2026 GMT | Jun 19 06:47:14 2027 GMT |
 | AXA SPDB Investment Managers Co., Ltd | ✅ Signed | Jun 19 02:45:19 2026 GMT | Jun 19 02:45:19 2027 GMT |
 | ACE INA Holdings Inc | ✅ Signed | Jun 11 11:35:49 2026 GMT | Jun 11 11:35:49 2027 GMT |
@@ -181,7 +182,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
 | SDIC TAIKANG TRUST Co.,LTD | ✅ Signed | Dec 24 00:14:51 2025 GMT | Dec 24 00:14:51 2026 GMT |
-| Kingnet Technology (HK) Limited | ⚠️ Status: Unknown | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
 
 ---
 
