@@ -130,7 +130,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Hyundai Department Store Co., Ltd | ✅ Signed | May 11 04:48:02 2026 GMT | May 11 04:48:02 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
 | BAOSTEEL GROUP CORPORATION | ✅ Signed | May 11 01:44:54 2026 GMT | May 11 01:44:54 2027 GMT |
-| Maruti Suzuki India Limited 3 | ✅ Signed | Oct 27 11:30:36 2026 GMT | May 9 04:26:52 2027 GMT |
 | Yakult (China) Corporation | ✅ Signed | May 8 12:40:44 2026 GMT | May 8 12:40:44 2027 GMT |
 | Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
@@ -181,6 +180,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
+| Maruti Suzuki India Limited 3 | ⚠️ Status: Unknown | Oct 27 11:30:36 2026 GMT | May 9 04:26:52 2027 GMT |
 
 ---
 
