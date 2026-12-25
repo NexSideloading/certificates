@@ -46,6 +46,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Ecolab Inc (epid2026) | ❌ Revoked | Jun 29 03:14:07 2026 GMT | Jun 29 03:14:07 2027 GMT |
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (workone) | ❌ Revoked | Jun 23 08:49:44 2026 GMT | Jun 23 08:49:44 2027 GMT |
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (worktwo) | ❌ Revoked | Jun 23 08:49:28 2026 GMT | Jun 23 08:49:28 2027 GMT |
+| HANSSEM | ❌ Revoked | Jun 28 21:55:31 2026 GMT | Jun 19 01:41:19 2027 GMT |
 | Moving Increasingly Interconnected Technology Co., Ltd (comoaddw) | ❌ Revoked | Jun 13 11:29:31 2026 GMT | Jun 13 11:29:31 2027 GMT |
 | Moving Increasingly Interconnected Technology Co., Ltd (com.oa11) | ❌ Revoked | Jun 13 11:25:07 2026 GMT | Jun 13 11:25:07 2027 GMT |
 | China Telecom Corporation Limited (XC com ctq qmc yiban inde) | ❌ Revoked | May 5 04:09:18 2026 GMT | May 5 04:09:18 2027 GMT |
@@ -59,7 +60,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Viet Nam Rubber Group Limited (XC iOS demoss5) | ❌ Revoked | Jan 25 03:08:12 2026 GMT | Jan 25 03:08:12 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo4) | ❌ Revoked | Jan 25 03:07:51 2026 GMT | Jan 25 03:07:51 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo3) | ❌ Revoked | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
-| HANSSEM | | | |
 
 ---
 
@@ -131,6 +131,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Hyundai Department Store Co., Ltd | ✅ Signed | May 11 04:48:02 2026 GMT | May 11 04:48:02 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
 | BAOSTEEL GROUP CORPORATION | ✅ Signed | May 11 01:44:54 2026 GMT | May 11 01:44:54 2027 GMT |
+| Maruti Suzuki India Limited 3 | ✅ Signed | Oct 27 11:30:36 2026 GMT | May 9 04:26:52 2027 GMT |
 | Yakult (China) Corporation | ✅ Signed | May 8 12:40:44 2026 GMT | May 8 12:40:44 2027 GMT |
 | Shandong Inspur Software Co., Ltd | ✅ Signed | May 7 09:23:53 2026 GMT | May 7 09:23:53 2027 GMT |
 | Guangzhou Sanjing Electric Co., Ltd | ✅ Signed | May 6 06:52:36 2026 GMT | May 6 06:52:36 2027 GMT |
@@ -181,7 +182,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
 | ANANT INFOMEDIA PRIVATE LIMITED PRIVATE LIMITED | ✅ Signed | Dec 26 05:01:14 2025 GMT | Dec 26 05:01:14 2026 GMT |
-| Maruti Suzuki India Limited 3 | ⚠️ Status: Unknown | Oct 27 11:30:36 2026 GMT | May 9 04:26:52 2027 GMT |
 
 ---
 
