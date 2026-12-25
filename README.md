@@ -59,6 +59,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Viet Nam Rubber Group Limited (XC iOS demoss5) | ❌ Revoked | Jan 25 03:08:12 2026 GMT | Jan 25 03:08:12 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo4) | ❌ Revoked | Jan 25 03:07:51 2026 GMT | Jan 25 03:07:51 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo3) | ❌ Revoked | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
+| HANSSEM | | | |
 
 ---
 
