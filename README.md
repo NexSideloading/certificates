@@ -83,7 +83,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | CJ Freshway Corporation | ✅ Signed | Oct 13 01:54:43 2026 GMT | Oct 13 01:54:43 2027 GMT |
 | SK intellix Co., Ltd | ✅ Signed | Oct 12 07:42:28 2026 GMT | Oct 12 07:42:28 2027 GMT |
 | Senseonics Incorporated | ✅ Signed | Oct 9 17:26:23 2026 GMT | Oct 9 17:26:23 2027 GMT |
-| Apple Inc-Demo Units | Signed | Oct 8 10:41:40 2026 GMT | Oct 8 10:41:40 2027 GMT |
+| Apple Inc-Demo Units | ✅ Signed | Oct 8 10:41:40 2026 GMT | Oct 8 10:41:40 2027 GMT |
 | HDFC Life Insurance Company Limited | ✅ Signed | Oct 7 10:03:17 2026 GMT | Oct 7 10:03:17 2027 GMT |
 | CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD | ✅ Signed | Oct 6 10:50:56 2026 GMT | Oct 6 10:50:56 2027 GMT |
 | Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
@@ -125,8 +125,8 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
 | Encore Field Marketing Solutions Inc | ✅ Signed | May 19 18:34:53 2026 GMT | May 19 18:34:53 2027 GMT |
-| Cyber Internet Services Private Ltd | Signed | May 19 06:00:02 2026 GMT | May 19 06:00:02 2027 GMT |
-| Syngenta Crop Protection AG | Signed | Jul 9 09:53:41 2026 GMT | May 16 10:23:33 2027 GMT |
+| Cyber Internet Services Private Ltd | ✅ Signed | May 19 06:00:02 2026 GMT | May 19 06:00:02 2027 GMT |
+| Syngenta Crop Protection AG | ✅ Signed | Jul 9 09:53:41 2026 GMT | May 16 10:23:33 2027 GMT |
 | Taipei Rapid Transit Corporation | ✅ Signed | May 15 08:16:34 2026 GMT | May 15 08:16:34 2027 GMT |
 | Hyundai Department Store Co., Ltd | ✅ Signed | May 11 04:48:02 2026 GMT | May 11 04:48:02 2027 GMT |
 | Toyota Internet (Beijing) Technology Development Co., Ltd | ✅ Signed | May 11 01:57:04 2026 GMT | May 11 01:57:04 2027 GMT |
@@ -169,7 +169,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | The Korea Securities Finance Corporation | ✅ Signed | Feb 6 00:17:20 2026 GMT | Feb 6 00:17:20 2027 GMT |
 | Magnetic Media Network S.P.A | ✅ Signed | Feb 5 13:38:45 2026 GMT | Feb 5 13:38:45 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
-| Shenzhen Airport Group Co. Ltd | Signed | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
+| Shenzhen Airport Group Co. Ltd | ✅ Signed | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 | Virtual Systems Solutions Inc | ✅ Signed | Jan 29 17:01:23 2026 GMT | Jan 29 17:01:23 2027 GMT |
 | EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) | ✅ Signed | Jan 28 13:45:53 2026 GMT | Jan 28 13:45:53 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
