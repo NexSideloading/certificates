@@ -112,7 +112,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | AKBANK A.S | ✅ Signed | Jul 9 08:57:38 2026 GMT | Jul 9 08:57:38 2027 GMT |
 | Taipei Veterans General Hospital | ✅ Signed | Jul 8 02:42:45 2026 GMT | Jul 8 02:42:45 2027 GMT |
 | Luckin Coffee Group Co., Ltd | ✅ Signed | Jul 7 03:59:56 2026 GMT | Jul 7 03:59:56 2027 GMT |
-| HANSSEM | ✅ Signed | Jun 26 08:55:58 2026 GMT | Jun 26 08:55:58 2027 GMT |
 | Harley-Davidson, Inc | ✅ Signed | Jun 25 12:20:43 2026 GMT | Jun 25 12:20:43 2027 GMT |
 | Legendsec Information Technology (Beijing) Inc | ✅ Signed | Jun 24 02:56:42 2026 GMT | Jun 24 02:56:42 2027 GMT |
 | Kingnet Technology (HK) Limited | ✅ Signed | Jun 23 02:32:12 2026 GMT | Jun 23 02:32:12 2027 GMT |
