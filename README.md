@@ -180,7 +180,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
-| Shenzhen Airport Group Co. Ltd | ❌ Revoked | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 
 ---
 
