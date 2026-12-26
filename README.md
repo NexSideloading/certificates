@@ -48,7 +48,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (workone) | ❌ Revoked | Jun 23 08:49:44 2026 GMT | Jun 23 08:49:44 2027 GMT |
 | Jiangsu Simcere Pharmaceutical Co.,Ltd (worktwo) | ❌ Revoked | Jun 23 08:49:28 2026 GMT | Jun 23 08:49:28 2027 GMT |
 | HANSSEM | ❌ Revoked | Jun 28 21:55:31 2026 GMT | Jun 19 01:41:19 2027 GMT |
-| Moving Increasingly Interconnected Technology Co., Ltd (comoaddw) | ❌ Revoked | Jun 13 11:29:31 2026 GMT | Jun 13 11:29:31 2027 GMT |
+| Moving Increasingly Interconnected Technology Co., Ltd (comoaddw) | ⚠️ Status: Unknown | Jun 13 11:29:31 2026 GMT | Jun 13 11:29:31 2027 GMT |
 | Moving Increasingly Interconnected Technology Co., Ltd (com.oa11) | ❌ Revoked | Jun 13 11:25:07 2026 GMT | Jun 13 11:25:07 2027 GMT |
 | China Telecom Corporation Limited (XC com ctq qmc yiban inde) | ❌ Revoked | May 5 04:09:18 2026 GMT | May 5 04:09:18 2027 GMT |
 | HSBC Bank plc | ❌ Revoked | May 4 05:56:26 2026 GMT | May 4 05:56:26 2027 GMT |
@@ -169,7 +169,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | The Korea Securities Finance Corporation | ✅ Signed | Feb 6 00:17:20 2026 GMT | Feb 6 00:17:20 2027 GMT |
 | Magnetic Media Network S.P.A | ✅ Signed | Feb 5 13:38:45 2026 GMT | Feb 5 13:38:45 2027 GMT |
 | SM Prime Holdings, Inc | ✅ Signed | Feb 5 07:53:21 2026 GMT | Feb 5 07:53:21 2027 GMT |
-| Shenzhen Airport Group Co. Ltd | ✅ Signed | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 | Virtual Systems Solutions Inc | ✅ Signed | Jan 29 17:01:23 2026 GMT | Jan 29 17:01:23 2027 GMT |
 | EMIRATES NATIONAL BANK OF DUB AI (P.J.S.C) | ✅ Signed | Jan 28 13:45:53 2026 GMT | Jan 28 13:45:53 2027 GMT |
 | DONG A PHARM.CO.,LTD | ✅ Signed | Jan 20 02:27:28 2026 GMT | Jan 20 02:27:28 2027 GMT |
@@ -181,6 +180,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
+| Shenzhen Airport Group Co. Ltd | ❌ Revoked | Feb 2 06:56:20 2026 GMT | Feb 2 06:56:20 2027 GMT |
 
 ---
 
