@@ -122,6 +122,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
 | Metropolitan Transportation Authority | ✅ Signed | Jun 2 15:07:37 2026 GMT | Jun 2 15:07:37 2027 GMT |
+| SK ecoplant Co., Ltd | ✅ Signed | Aug 27 06:57:54 2026 GMT | May 31 01:36:27 2027 GMT |
 | Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
 | Encore Field Marketing Solutions Inc | ✅ Signed | May 19 18:34:53 2026 GMT | May 19 18:34:53 2027 GMT |
@@ -180,7 +181,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
-| SK ecoplant Co., Ltd | | | |
 
 ---
 
