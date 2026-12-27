@@ -88,6 +88,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | CHANGI AIRPORT GROUP (SINGAPORE) PTE. LTD | ✅ Signed | Oct 6 10:50:56 2026 GMT | Oct 6 10:50:56 2027 GMT |
 | Adobe Systems Inc | ✅ Signed | Sep 30 09:35:41 2026 GMT | Sep 30 09:35:41 2027 GMT |
 | JINZHONG BANK CO., LTD | ✅ Signed | Sep 28 15:00:00 2026 GMT | Sep 28 15:00:00 2027 GMT |
+| SHANGHAI HSIN YIH REAL ESTATE CO., LTD | ✅ Signed | Sep 21 09:42:32 2026 GMT | Sep 21 09:42:32 2027 GMT |
 | National Petroleum and natural gas pipeline network Group Co., Ltd | ✅ Signed | Sep 21 03:22:20 2026 GMT | Sep 21 03:22:20 2027 GMT |
 | TIANJIN TINGYU CONSULTING CO.,LTD | ✅ Signed | Sep 21 00:54:30 2026 GMT | Sep 21 00:54:30 2027 GMT |
 | SCREEN SPE SINGAPORE Pte. Ltd | ✅ Signed | Sep 15 10:14:38 2026 GMT | Sep 15 10:14:38 2027 GMT |
@@ -181,7 +182,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Target Corporation | ✅ Signed | Jan 6 16:06:09 2026 GMT | Jan 6 16:06:09 2027 GMT |
 | FPT TELECOM JOINT STOCK COMPANY | ✅ Signed | Jan 6 02:45:05 2026 GMT | Jan 6 02:45:05 2027 GMT |
 | Comviva Technologies Limited | ✅ Signed | Jan 2 07:39:36 2026 GMT | Jan 2 07:39:36 2027 GMT |
-| SHANGHAI HSIN YIH REAL ESTATE CO., LTD | | | |
 
 ---
 
