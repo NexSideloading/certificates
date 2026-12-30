@@ -39,7 +39,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
 | Hankooktire and Technology Co., Ltd | ✅ Signed | Jul 15 23:18:14 2026 GMT | Feb 21 04:17:02 2027 GMT |
-| Yonsei Medical Center | ✅ Signed | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 | Chengdu Railway Bureau | ❌ Revoked | Oct 2 12:12:27 2026 GMT | Oct 2 12:12:27 2027 GMT |
 | Ecolab Inc (epiddev) | ❌ Revoked | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
 | Ecolab Inc (epidqa) | ❌ Revoked | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
@@ -62,6 +61,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Viet Nam Rubber Group Limited (XC iOS demoss5) | ❌ Revoked | Jan 25 03:08:12 2026 GMT | Jan 25 03:08:12 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo4) | ❌ Revoked | Jan 25 03:07:51 2026 GMT | Jan 25 03:07:51 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo3) | ❌ Revoked | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
+| Yonsei Medical Center | ❌ Revoked | Jan 19 04:35:19 2026 GMT | Jan 19 04:35:19 2027 GMT |
 
 ---
 
