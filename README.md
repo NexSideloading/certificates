@@ -123,7 +123,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | Hunet Co. Ltd | ✅ Signed | Jun 9 08:17:42 2026 GMT | Jun 9 08:17:42 2027 GMT |
 | Asia United Bank Corporation | ✅ Signed | Jun 9 07:50:37 2026 GMT | Jun 9 07:50:37 2027 GMT |
 | Shanghai PizzaVest Fast Food Co., Ltd | ✅ Signed | Jun 6 06:45:57 2026 GMT | Jun 6 06:45:57 2027 GMT |
-| Metropolitan Transportation Authority | Signed | Jun 2 15:07:37 2026 GMT | Jun 2 15:07:37 2027 GMT |
+| Metropolitan Transportation Authority | ✅ Signed | Jun 2 15:07:37 2026 GMT | Jun 2 15:07:37 2027 GMT |
 | SK ecoplant Co., Ltd | ✅ Signed | Aug 27 06:57:54 2026 GMT | May 31 01:36:27 2027 GMT |
 | Best Bar Pty Ltd | ✅ Signed | May 26 02:08:06 2026 GMT | May 26 02:08:06 2027 GMT |
 | Sodra skogsagarna ekonomisk forening | ✅ Signed | May 22 12:40:32 2026 GMT | May 22 12:40:32 2027 GMT |
