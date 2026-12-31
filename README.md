@@ -38,7 +38,6 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 ## Certificates
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
-| Hankooktire and Technology Co., Ltd | ✅ Signed | Jul 15 23:18:14 2026 GMT | Feb 21 04:17:02 2027 GMT |
 | Chengdu Railway Bureau | ❌ Revoked | Oct 2 12:12:27 2026 GMT | Oct 2 12:12:27 2027 GMT |
 | Ecolab Inc (epiddev) | ❌ Revoked | Sep 6 11:40:12 2026 GMT | Sep 6 11:40:12 2027 GMT |
 | Ecolab Inc (epidqa) | ❌ Revoked | Jul 30 13:49:26 2026 GMT | Jul 30 13:49:26 2027 GMT |
@@ -54,6 +53,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | HSBC Bank plc | ❌ Revoked | May 4 05:56:26 2026 GMT | May 4 05:56:26 2027 GMT |
 | China Telecom Corporation Limited (XC com ctq qmc yiban product) | ❌ Revoked | Apr 23 08:44:02 2026 GMT | Apr 23 08:44:02 2027 GMT |
 | China Telecom Corporation Limited (XC com ctq qmc yiban p) | ❌ Revoked | Apr 23 08:41:58 2026 GMT | Apr 23 08:41:58 2027 GMT |
+| Hankooktire and Technology Co., Ltd | ❌ Revoked | Jul 15 23:18:14 2026 GMT | Feb 21 04:17:02 2027 GMT |
 | XL AXIATA, PT TBK | ❌ Revoked | Feb 19 04:09:48 2026 GMT | Feb 19 04:09:48 2027 GMT |
 | RAKUTEN SECURITIES,INC. (shisankeisei Pushnotification) | ❌ Revoked | Feb 9 01:15:30 2026 GMT | Feb 9 01:15:30 2027 GMT |
 | National Oilwell Varco, Inc (WB Carbon) | ❌ Revoked | Jan 26 22:25:33 2026 GMT | Jan 26 22:25:33 2027 GMT |
