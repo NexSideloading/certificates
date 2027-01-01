@@ -35,6 +35,10 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 
 ---
 
+**Recommended Certificate:**: The Saudi British Bank
+
+---
+
 ## Certificates
 | Certificate | Status | Valid From | Valid To |
 |:--------|:------|:----------|:--------|
